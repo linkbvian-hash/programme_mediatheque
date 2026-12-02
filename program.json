@@ -1,15 +1,15 @@
 {
   "current": {
     "year": 2026,
-    "month": 11,
-    "label": "Novembre 2026",
+    "month": 12,
+    "label": "Décembre 2026",
     "url": "",
     "available": false
   },
   "next": {
-    "year": 2026,
-    "month": 12,
-    "label": "Décembre 2026",
+    "year": 2027,
+    "month": 1,
+    "label": "Janvier 2027",
     "url": "",
     "available": false
   }
